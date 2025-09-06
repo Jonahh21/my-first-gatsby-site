@@ -16,7 +16,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@tailwindcss/vite": "^4.1.13",
     "autoprefixer": "^10.4.21",
+    "daisyui": "^5.1.7",
     "gatsby": "^5.14.6",
     "gatsby-plugin-postcss": "^6.15.0",
     "postcss": "^8.5.6",
